@@ -1,0 +1,6 @@
+# CPU example and reward callback. Install the GPU stack with verl separately.
+numpy>=1.24
+pandas>=2.0,<3
+pyarrow>=12
+pyqlib==0.9.6
+PyYAML>=6

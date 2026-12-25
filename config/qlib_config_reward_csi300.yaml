@@ -1,0 +1,30 @@
+task:
+  dataset:
+    class: DatasetH
+    module_path: qlib.data.dataset
+    kwargs:
+      handler:
+        class: CustomAlphaVrule
+        module_path: qlib_custom_class
+        kwargs:
+          start_time: "2018-01-01"
+          end_time: "2019-12-31"
+          fit_start_time: "2018-01-01"
+          fit_end_time: "2019-12-31"
+          instruments: csi300
+          fields: []
+          infer_processors:
+            - class: RobustZScoreNorm
+              kwargs:
+                fields_group: feature
+                clip_outlier: true
+            - class: Fillna
+              kwargs:
+                fields_group: feature
+          learn_processors:
+            - class: DropnaLabel
+            - class: CSRankNorm
+              kwargs:
+                fields_group: label
+      segments:
+        insample: ["2018-01-01", "2019-12-31"]

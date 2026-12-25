@@ -1,0 +1,17 @@
+# Track only the public example files.
+*
+!.gitignore
+!README.md
+!LICENSE
+!prepare.py
+!reward.py
+!launch.sh
+!run_dapo_8B.sh
+!test_example.py
+!requirements.txt
+!demo_market.py
+!qlib_rules.md
+!qlib_custom_class.py
+!/config/
+!/config/qlib_config_reward_csi300.yaml
+!/config/qlib_config_reward_sp500.yaml
